@@ -1,4 +1,4 @@
-<h1>Hi, I am ZL</hi>
+<h1>Hi, I am ZL</h1>
 
 <p>I am a developer from Malaysia and learned coding since when I was 8</p>
 <p>YOU SHOULD TRY OUT: SealKernel and ArcticWM (pinned)</p>
