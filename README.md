@@ -27,10 +27,10 @@ zllai26@my_site:~$ cat skills
 
 | Project | Language | What it is |
 | --- | --- | --- |
-| [zlwm](https://github.com/zllai26/zlwm) | C | A very lightweight X11 window manager |
+| [zlwm](https://zllai26.lab26.my/zlwm) | C | A very lightweight X11 window manager |
 | [SealShell](https://zllai26.lab26.my/sealshell) | C | A very minimal, lightweight shell |
 | [SealKernel](https://zllai26.lab26.my/sealkernel) | C++ / C | A simshell for testing basic shell functions in a restricted, simulated environment |
-| termitimer | C | A CLI-based cube timer |
+| [termitimer] | C | A CLI-based cube timer |
 | dsalib.h | C | A DSA (data sorting and analysis) library so programmers don't have to write so much DSA code |
 | [TSAStream](https://zllai26.lab26.my/tsastream) | Python | Compares streaming marks and shows them in a graph |
 | [jsTimer](https://zllai26.lab26.my/jstimer) | JavaScript | A cubing timer with features csTimer doesn't have |
